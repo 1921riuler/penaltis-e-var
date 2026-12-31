@@ -1,0 +1,1287 @@
+{
+ "gerado": "2026-12-31",
+ "jogos": 2660,
+ "anos": [
+  {
+   "ano": 2020,
+   "jogos": 380,
+   "n": 145,
+   "gol": 111,
+   "defesa": 23,
+   "fora": 7,
+   "trave": 4,
+   "var": 59,
+   "casa": 77,
+   "conv": 0.7655172413793103
+  },
+  {
+   "ano": 2021,
+   "jogos": 380,
+   "n": 110,
+   "gol": 86,
+   "defesa": 15,
+   "fora": 4,
+   "trave": 5,
+   "var": 46,
+   "casa": 68,
+   "conv": 0.7818181818181819
+  },
+  {
+   "ano": 2022,
+   "jogos": 380,
+   "n": 124,
+   "gol": 98,
+   "defesa": 18,
+   "fora": 3,
+   "trave": 5,
+   "var": 52,
+   "casa": 77,
+   "conv": 0.7903225806451613
+  },
+  {
+   "ano": 2023,
+   "jogos": 380,
+   "n": 118,
+   "gol": 95,
+   "defesa": 14,
+   "fora": 5,
+   "trave": 4,
+   "var": 36,
+   "casa": 67,
+   "conv": 0.8050847457627118
+  },
+  {
+   "ano": 2024,
+   "jogos": 380,
+   "n": 102,
+   "gol": 76,
+   "defesa": 23,
+   "fora": 2,
+   "trave": 1,
+   "var": 40,
+   "casa": 64,
+   "conv": 0.7450980392156863
+  },
+  {
+   "ano": 2025,
+   "jogos": 380,
+   "n": 109,
+   "gol": 90,
+   "defesa": 15,
+   "fora": 1,
+   "trave": 3,
+   "var": 56,
+   "casa": 70,
+   "conv": 0.8256880733944955
+  },
+  {
+   "ano": 2026,
+   "jogos": 380,
+   "n": 92,
+   "gol": 73,
+   "defesa": 11,
+   "fora": 5,
+   "trave": 3,
+   "var": 32,
+   "casa": 60,
+   "conv": 0.7934782608695652
+  }
+ ],
+ "kpis": {
+  "n": 800,
+  "por_jogo": 0.3007518796992481,
+  "conv": 0.78625,
+  "var_share": 0.40125,
+  "defesa": 119,
+  "casa": 0.60375,
+  "n_var": 1273
+ },
+ "conv_var": {
+  "com": 0.7725856697819314,
+  "sem": 0.7954070981210856
+ },
+ "faixas": [
+  {
+   "faixa": "1-15",
+   "n": 73,
+   "conv": 0.821917808219178
+  },
+  {
+   "faixa": "16-30",
+   "n": 99,
+   "conv": 0.7272727272727273
+  },
+  {
+   "faixa": "31-45",
+   "n": 186,
+   "conv": 0.8225806451612904
+  },
+  {
+   "faixa": "46-60",
+   "n": 90,
+   "conv": 0.7555555555555555
+  },
+  {
+   "faixa": "61-75",
+   "n": 135,
+   "conv": 0.7777777777777778
+  },
+  {
+   "faixa": "76-90+",
+   "n": 217,
+   "conv": 0.7880184331797235
+  }
+ ],
+ "habilidade": {
+  "cobradores": 55,
+  "media": 0.8050314465408805,
+  "var_obs": 0.01761260810241571,
+  "var_binom": 0.019378095518867922,
+  "prop_real": 0.0,
+  "r_split": -0.001544756405597489,
+  "n_split": 23
+ },
+ "cobradores": [
+  {
+   "lo": 0.5952915551476452,
+   "hi": 0.9075531089521192,
+   "pid": 358554,
+   "nome": "Gabriel Barbosa",
+   "clube": "Flamengo",
+   "ultimo": 2026,
+   "n": 24,
+   "gols": 19,
+   "conv": 0.7916666666666666,
+   "est": 0.78625000013,
+   "defesas": 1
+  },
+  {
+   "lo": 0.6286194521470433,
+   "hi": 0.9302145964938723,
+   "pid": 243109,
+   "nome": "Reinaldo",
+   "clube": "Mirassol",
+   "ultimo": 2026,
+   "n": 23,
+   "gols": 19,
+   "conv": 0.8260869565217391,
+   "est": 0.78625000091625,
+   "defesas": 1
+  },
+  {
+   "lo": 0.7638641064874331,
+   "hi": 0.9911187805671268,
+   "pid": 34705,
+   "nome": "Hulk",
+   "clube": "Atlético Mineiro",
+   "ultimo": 2026,
+   "n": 20,
+   "gols": 19,
+   "conv": 0.95,
+   "est": 0.7862500032749999,
+   "defesas": 1
+  },
+  {
+   "lo": 0.5699064013154177,
+   "hi": 0.9340852122641324,
+   "pid": 840020,
+   "nome": "Raphael Veiga",
+   "clube": "Palmeiras",
+   "ultimo": 2025,
+   "n": 16,
+   "gols": 13,
+   "conv": 0.8125,
+   "est": 0.78625000042,
+   "defesas": 1
+  },
+  {
+   "lo": 0.5699064013154177,
+   "hi": 0.9340852122641324,
+   "pid": 124997,
+   "nome": "Alan Patrick",
+   "clube": "Internacional",
+   "ultimo": 2026,
+   "n": 16,
+   "gols": 13,
+   "conv": 0.8125,
+   "est": 0.78625000042,
+   "defesas": 2
+  },
+  {
+   "lo": 0.41713125151212976,
+   "hi": 0.8482389930530876,
+   "pid": 840219,
+   "nome": "Pedro Guilherme",
+   "clube": "Flamengo",
+   "ultimo": 2026,
+   "n": 15,
+   "gols": 10,
+   "conv": 0.6666666666666666,
+   "est": 0.7862499982062501,
+   "defesas": 3
+  },
+  {
+   "lo": 0.357464427565077,
+   "hi": 0.8017577191740534,
+   "pid": 282557,
+   "nome": "Luciano",
+   "clube": "São Paulo",
+   "ultimo": 2026,
+   "n": 15,
+   "gols": 9,
+   "conv": 0.6,
+   "est": 0.78624999720625,
+   "defesas": 6
+  },
+  {
+   "lo": 0.6668546607175265,
+   "hi": 0.9862899336203037,
+   "pid": 35519,
+   "nome": "Fábio Santos",
+   "clube": "Corinthians",
+   "ultimo": 2023,
+   "n": 13,
+   "gols": 12,
+   "conv": 0.9230769230769231,
+   "est": 0.7862500017787499,
+   "defesas": 0
+  },
+  {
+   "lo": 0.46768966087934005,
+   "hi": 0.9110599603710386,
+   "pid": 798127,
+   "nome": "Marinho",
+   "clube": "Santos",
+   "ultimo": 2023,
+   "n": 12,
+   "gols": 9,
+   "conv": 0.75,
+   "est": 0.786249999565,
+   "defesas": 0
+  },
+  {
+   "lo": 0.7574992425007574,
+   "hi": 1.0,
+   "pid": 221636,
+   "nome": "Edenilson",
+   "clube": "Internacional",
+   "ultimo": 2022,
+   "n": 12,
+   "gols": 12,
+   "conv": 1.0,
+   "est": 0.786250002565,
+   "defesas": 0
+  },
+  {
+   "lo": 0.5519636426153274,
+   "hi": 0.9530358523851776,
+   "pid": 789100,
+   "nome": "Tiquinho Soares",
+   "clube": "Botafogo",
+   "ultimo": 2025,
+   "n": 12,
+   "gols": 10,
+   "conv": 0.8333333333333334,
+   "est": 0.7862500005649999,
+   "defesas": 2
+  },
+  {
+   "lo": 0.49015684672072335,
+   "hi": 0.9433190520193067,
+   "pid": 165677,
+   "nome": "Thiago Galhardo",
+   "clube": "Internacional",
+   "ultimo": 2023,
+   "n": 10,
+   "gols": 8,
+   "conv": 0.8,
+   "est": 0.7862500001375,
+   "defesas": 2
+  },
+  {
+   "lo": 0.39677321997956516,
+   "hi": 0.892210712513788,
+   "pid": 143846,
+   "nome": "Eduardo Sasha",
+   "clube": "Red Bull Bragantino",
+   "ultimo": 2026,
+   "n": 10,
+   "gols": 7,
+   "conv": 0.7,
+   "est": 0.7862499991375,
+   "defesas": 2
+  },
+  {
+   "lo": 0.49015684672072335,
+   "hi": 0.9433190520193067,
+   "pid": 850987,
+   "nome": "Robson",
+   "clube": "Coritiba",
+   "ultimo": 2023,
+   "n": 10,
+   "gols": 8,
+   "conv": 0.8,
+   "est": 0.7862500001375,
+   "defesas": 1
+  },
+  {
+   "lo": 0.3126695474501864,
+   "hi": 0.8318224187964902,
+   "pid": 363688,
+   "nome": "Yago Pikachu",
+   "clube": "Fortaleza",
+   "ultimo": 2026,
+   "n": 10,
+   "gols": 6,
+   "conv": 0.6,
+   "est": 0.7862499981375001,
+   "defesas": 3
+  },
+  {
+   "lo": 0.7224598312333834,
+   "hi": 1.0,
+   "pid": 913594,
+   "nome": "Guilherme Bissoli",
+   "clube": "Avaí",
+   "ultimo": 2022,
+   "n": 10,
+   "gols": 10,
+   "conv": 1.0,
+   "est": 0.7862500021375,
+   "defesas": 0
+  },
+  {
+   "lo": 0.35419734749908977,
+   "hi": 0.879418401317257,
+   "pid": 270287,
+   "nome": "Deyverson",
+   "clube": "Cuiabá",
+   "ultimo": 2025,
+   "n": 9,
+   "gols": 6,
+   "conv": 0.6666666666666666,
+   "est": 0.78624999892375,
+   "defesas": 2
+  },
+  {
+   "lo": 0.40926987910258916,
+   "hi": 0.9285223111419724,
+   "pid": 5672,
+   "nome": "Nenê",
+   "clube": "Fluminense",
+   "ultimo": 2025,
+   "n": 8,
+   "gols": 6,
+   "conv": 0.75,
+   "est": 0.78624999971,
+   "defesas": 2
+  },
+  {
+   "lo": 0.5291051942301386,
+   "hi": 0.9775830911367038,
+   "pid": 37006,
+   "nome": "Eduardo Vargas",
+   "clube": "Atlético Mineiro",
+   "ultimo": 2024,
+   "n": 8,
+   "gols": 7,
+   "conv": 0.875,
+   "est": 0.78625000071,
+   "defesas": 1
+  },
+  {
+   "lo": 0.6755843804891231,
+   "hi": 1.0,
+   "pid": 1047227,
+   "nome": "Marcos Leonardo",
+   "clube": "Santos",
+   "ultimo": 2023,
+   "n": 8,
+   "gols": 8,
+   "conv": 1.0,
+   "est": 0.78625000171,
+   "defesas": 0
+  },
+  {
+   "lo": 0.40926987910258916,
+   "hi": 0.9285223111419724,
+   "pid": 340519,
+   "nome": "Jonathan Calleri",
+   "clube": "São Paulo",
+   "ultimo": 2026,
+   "n": 8,
+   "gols": 6,
+   "conv": 0.75,
+   "est": 0.78624999971,
+   "defesas": 0
+  },
+  {
+   "lo": 0.5291051942301386,
+   "hi": 0.9775830911367038,
+   "pid": 559036,
+   "nome": "Gustavo Scarpa",
+   "clube": "Palmeiras",
+   "ultimo": 2024,
+   "n": 8,
+   "gols": 7,
+   "conv": 0.875,
+   "est": 0.78625000071,
+   "defesas": 1
+  },
+  {
+   "lo": 0.30573785458380187,
+   "hi": 0.863158240538479,
+   "pid": 954888,
+   "nome": "Kaio Jorge",
+   "clube": "Cruzeiro",
+   "ultimo": 2026,
+   "n": 8,
+   "gols": 5,
+   "conv": 0.625,
+   "est": 0.78624999871,
+   "defesas": 2
+  },
+  {
+   "lo": 0.35892909014821267,
+   "hi": 0.9177828342909844,
+   "pid": 29106,
+   "nome": "Wellington Paulista",
+   "clube": "Fortaleza",
+   "ultimo": 2023,
+   "n": 7,
+   "gols": 5,
+   "conv": 0.7142857142857143,
+   "est": 0.78624999949625,
+   "defesas": 2
+  },
+  {
+   "lo": 0.35892909014821267,
+   "hi": 0.9177828342909844,
+   "pid": 787607,
+   "nome": "Keno",
+   "clube": "Atlético Mineiro",
+   "ultimo": 2023,
+   "n": 7,
+   "gols": 5,
+   "conv": 0.7142857142857143,
+   "est": 0.78624999949625,
+   "defesas": 2
+  },
+  {
+   "lo": 0.48686549668097007,
+   "hi": 0.9743210440510253,
+   "pid": 1101714,
+   "nome": "Vina",
+   "clube": "Ceará",
+   "ultimo": 2021,
+   "n": 7,
+   "gols": 6,
+   "conv": 0.8571428571428571,
+   "est": 0.78625000049625,
+   "defesas": 1
+  },
+  {
+   "lo": 0.48686549668097007,
+   "hi": 0.9743210440510253,
+   "pid": 586662,
+   "nome": "David Terans",
+   "clube": "Athletico",
+   "ultimo": 2022,
+   "n": 7,
+   "gols": 6,
+   "conv": 0.8571428571428571,
+   "est": 0.78625000049625,
+   "defesas": 1
+  },
+  {
+   "lo": 0.2504542304090258,
+   "hi": 0.8417830777373732,
+   "pid": 979861,
+   "nome": "Isidro Pitta",
+   "clube": "Cuiabá",
+   "ultimo": 2026,
+   "n": 7,
+   "gols": 4,
+   "conv": 0.5714285714285714,
+   "est": 0.78624999849625,
+   "defesas": 2
+  },
+  {
+   "lo": 0.35892909014821267,
+   "hi": 0.9177828342909844,
+   "pid": 359024,
+   "nome": "Juan Martín Lucero",
+   "clube": "Fortaleza",
+   "ultimo": 2025,
+   "n": 7,
+   "gols": 5,
+   "conv": 0.7142857142857143,
+   "est": 0.78624999949625,
+   "defesas": 2
+  },
+  {
+   "lo": 0.35892909014821267,
+   "hi": 0.9177828342909844,
+   "pid": 583974,
+   "nome": "Pablo Vegetti",
+   "clube": "Vasco da Gama",
+   "ultimo": 2025,
+   "n": 7,
+   "gols": 5,
+   "conv": 0.7142857142857143,
+   "est": 0.78624999949625,
+   "defesas": 2
+  },
+  {
+   "lo": 0.48686549668097007,
+   "hi": 0.9743210440510253,
+   "pid": 905463,
+   "nome": "Yuri Alberto",
+   "clube": "Corinthians",
+   "ultimo": 2026,
+   "n": 7,
+   "gols": 6,
+   "conv": 0.8571428571428571,
+   "est": 0.78625000049625,
+   "defesas": 1
+  },
+  {
+   "lo": 0.2504542304090258,
+   "hi": 0.8417830777373732,
+   "pid": 123223,
+   "nome": "Willian José",
+   "clube": "Bahia",
+   "ultimo": 2026,
+   "n": 7,
+   "gols": 4,
+   "conv": 0.5714285714285714,
+   "est": 0.78624999849625,
+   "defesas": 3
+  },
+  {
+   "lo": 0.6456611570247934,
+   "hi": 1.0,
+   "pid": 312110,
+   "nome": "Alex Telles",
+   "clube": "Botafogo",
+   "ultimo": 2026,
+   "n": 7,
+   "gols": 7,
+   "conv": 1.0,
+   "est": 0.78625000149625,
+   "defesas": 0
+  },
+  {
+   "lo": 0.6456611570247934,
+   "hi": 1.0,
+   "pid": 124712,
+   "nome": "Neymar",
+   "clube": "Santos",
+   "ultimo": 2026,
+   "n": 7,
+   "gols": 7,
+   "conv": 1.0,
+   "est": 0.78625000149625,
+   "defesas": 0
+  },
+  {
+   "lo": 0.6456611570247934,
+   "hi": 1.0,
+   "pid": 132874,
+   "nome": "Jorginho",
+   "clube": "Flamengo",
+   "ultimo": 2026,
+   "n": 7,
+   "gols": 7,
+   "conv": 1.0,
+   "est": 0.78625000149625,
+   "defesas": 0
+  },
+  {
+   "lo": 0.29998832134152864,
+   "hi": 0.9032306674407831,
+   "pid": 158561,
+   "nome": "Gilberto",
+   "clube": "Bahia",
+   "ultimo": 2025,
+   "n": 6,
+   "gols": 4,
+   "conv": 0.6666666666666666,
+   "est": 0.7862499992825001,
+   "defesas": 2
+  },
+  {
+   "lo": 0.6096569663469354,
+   "hi": 0.9999999999999999,
+   "pid": 599686,
+   "nome": "Iago Maidana",
+   "clube": "Sport Recife",
+   "ultimo": 2022,
+   "n": 6,
+   "gols": 6,
+   "conv": 1.0,
+   "est": 0.7862500012825,
+   "defesas": 0
+  },
+  {
+   "lo": 0.43649056343635395,
+   "hi": 0.9699474141282697,
+   "pid": 923948,
+   "nome": "Alerrandro",
+   "clube": "Vitória",
+   "ultimo": 2026,
+   "n": 6,
+   "gols": 5,
+   "conv": 0.8333333333333334,
+   "est": 0.7862500002825,
+   "defesas": 1
+  },
+  {
+   "lo": 0.6096569663469354,
+   "hi": 0.9999999999999999,
+   "pid": 866911,
+   "nome": "Pedro Raul",
+   "clube": "Goiás",
+   "ultimo": 2025,
+   "n": 6,
+   "gols": 6,
+   "conv": 1.0,
+   "est": 0.7862500012825,
+   "defesas": 0
+  },
+  {
+   "lo": 0.43649056343635395,
+   "hi": 0.9699474141282697,
+   "pid": 922546,
+   "nome": "Ademir",
+   "clube": "América Mineiro",
+   "ultimo": 2021,
+   "n": 6,
+   "gols": 5,
+   "conv": 0.8333333333333334,
+   "est": 0.7862500002825,
+   "defesas": 1
+  },
+  {
+   "lo": 0.6096569663469354,
+   "hi": 0.9999999999999999,
+   "pid": 808785,
+   "nome": "Vitor Bueno",
+   "clube": "Athletico",
+   "ultimo": 2026,
+   "n": 6,
+   "gols": 6,
+   "conv": 1.0,
+   "est": 0.7862500012825,
+   "defesas": 0
+  },
+  {
+   "lo": 0.29998832134152864,
+   "hi": 0.9032306674407831,
+   "pid": 844096,
+   "nome": "Jhon Arias",
+   "clube": "Fluminense",
+   "ultimo": 2025,
+   "n": 6,
+   "gols": 4,
+   "conv": 0.6666666666666666,
+   "est": 0.7862499992825001,
+   "defesas": 2
+  },
+  {
+   "lo": 0.43649056343635395,
+   "hi": 0.9699474141282697,
+   "pid": 1017264,
+   "nome": "Luciano Juba",
+   "clube": "Bahia",
+   "ultimo": 2026,
+   "n": 6,
+   "gols": 5,
+   "conv": 0.8333333333333334,
+   "est": 0.7862500002825,
+   "defesas": 1
+  }
+ ],
+ "k0": 1000000000.0,
+ "forca": {
+  "r_fav": 0.3063985458958173,
+  "r_con": -0.3900711464415867,
+  "n": 140
+ },
+ "clubes_pen": [
+  {
+   "clube": "Flamengo",
+   "jogos": 266,
+   "fav": 56,
+   "con": 28,
+   "fav38": 8.0,
+   "con38": 4.0
+  },
+  {
+   "clube": "Santos",
+   "jogos": 228,
+   "fav": 45,
+   "con": 46,
+   "fav38": 7.5,
+   "con38": 7.666666666666666
+  },
+  {
+   "clube": "Atlético Mineiro",
+   "jogos": 266,
+   "fav": 52,
+   "con": 30,
+   "fav38": 7.428571428571428,
+   "con38": 4.285714285714286
+  },
+  {
+   "clube": "América Mineiro",
+   "jogos": 114,
+   "fav": 22,
+   "con": 17,
+   "fav38": 7.333333333333333,
+   "con38": 5.666666666666666
+  },
+  {
+   "clube": "Internacional",
+   "jogos": 266,
+   "fav": 51,
+   "con": 35,
+   "fav38": 7.285714285714286,
+   "con38": 5.0
+  },
+  {
+   "clube": "Palmeiras",
+   "jogos": 266,
+   "fav": 47,
+   "con": 29,
+   "fav38": 6.7142857142857135,
+   "con38": 4.142857142857142
+  },
+  {
+   "clube": "Fortaleza",
+   "jogos": 228,
+   "fav": 39,
+   "con": 42,
+   "fav38": 6.5,
+   "con38": 7.0
+  },
+  {
+   "clube": "São Paulo",
+   "jogos": 266,
+   "fav": 44,
+   "con": 38,
+   "fav38": 6.285714285714286,
+   "con38": 5.428571428571428
+  },
+  {
+   "clube": "Grêmio",
+   "jogos": 228,
+   "fav": 37,
+   "con": 45,
+   "fav38": 6.166666666666667,
+   "con38": 7.5
+  },
+  {
+   "clube": "Bahia",
+   "jogos": 228,
+   "fav": 36,
+   "con": 36,
+   "fav38": 6.0,
+   "con38": 6.0
+  },
+  {
+   "clube": "Cuiabá",
+   "jogos": 152,
+   "fav": 22,
+   "con": 20,
+   "fav38": 5.5,
+   "con38": 5.0
+  },
+  {
+   "clube": "Goiás",
+   "jogos": 114,
+   "fav": 16,
+   "con": 20,
+   "fav38": 5.333333333333333,
+   "con38": 6.666666666666666
+  },
+  {
+   "clube": "Botafogo",
+   "jogos": 228,
+   "fav": 31,
+   "con": 31,
+   "fav38": 5.166666666666667,
+   "con38": 5.166666666666667
+  },
+  {
+   "clube": "Coritiba",
+   "jogos": 152,
+   "fav": 20,
+   "con": 34,
+   "fav38": 5.0,
+   "con38": 8.5
+  },
+  {
+   "clube": "Ceará",
+   "jogos": 152,
+   "fav": 20,
+   "con": 27,
+   "fav38": 5.0,
+   "con38": 6.75
+  },
+  {
+   "clube": "Vitória",
+   "jogos": 114,
+   "fav": 15,
+   "con": 15,
+   "fav38": 5.0,
+   "con38": 5.0
+  },
+  {
+   "clube": "Red Bull Bragantino",
+   "jogos": 266,
+   "fav": 34,
+   "con": 43,
+   "fav38": 4.857142857142857,
+   "con38": 6.142857142857142
+  },
+  {
+   "clube": "Corinthians",
+   "jogos": 266,
+   "fav": 34,
+   "con": 42,
+   "fav38": 4.857142857142857,
+   "con38": 6.0
+  },
+  {
+   "clube": "Cruzeiro",
+   "jogos": 152,
+   "fav": 19,
+   "con": 13,
+   "fav38": 4.75,
+   "con38": 3.25
+  },
+  {
+   "clube": "Sport Recife",
+   "jogos": 114,
+   "fav": 14,
+   "con": 18,
+   "fav38": 4.666666666666666,
+   "con38": 6.0
+  },
+  {
+   "clube": "Fluminense",
+   "jogos": 266,
+   "fav": 32,
+   "con": 32,
+   "fav38": 4.571428571428571,
+   "con38": 4.571428571428571
+  },
+  {
+   "clube": "Athletico",
+   "jogos": 228,
+   "fav": 26,
+   "con": 30,
+   "fav38": 4.333333333333333,
+   "con38": 5.0
+  },
+  {
+   "clube": "Atlético Goianiense",
+   "jogos": 152,
+   "fav": 16,
+   "con": 26,
+   "fav38": 4.0,
+   "con38": 6.5
+  },
+  {
+   "clube": "Vasco da Gama",
+   "jogos": 190,
+   "fav": 18,
+   "con": 23,
+   "fav38": 3.6,
+   "con38": 4.6
+  },
+  {
+   "clube": "Juventude",
+   "jogos": 152,
+   "fav": 14,
+   "con": 33,
+   "fav38": 3.5,
+   "con38": 8.25
+  }
+ ],
+ "var_anos": [
+  {
+   "ano": 2020,
+   "jogos": 380,
+   "pênalti dado pelo VAR": 59,
+   "pênalti cancelado": 7,
+   "gol anulado": 55,
+   "gol validado": 23,
+   "cartão promovido": 30,
+   "vermelho dado": 4,
+   "cartão ao jogador errado": 3,
+   "confirmadas": 26,
+   "total": 211
+  },
+  {
+   "ano": 2021,
+   "jogos": 380,
+   "pênalti dado pelo VAR": 47,
+   "pênalti cancelado": 19,
+   "gol anulado": 39,
+   "gol validado": 22,
+   "cartão promovido": 22,
+   "vermelho dado": 3,
+   "cartão ao jogador errado": 0,
+   "confirmadas": 24,
+   "total": 177
+  },
+  {
+   "ano": 2022,
+   "jogos": 380,
+   "pênalti dado pelo VAR": 54,
+   "pênalti cancelado": 18,
+   "gol anulado": 44,
+   "gol validado": 17,
+   "cartão promovido": 33,
+   "vermelho dado": 1,
+   "cartão ao jogador errado": 4,
+   "confirmadas": 27,
+   "total": 200
+  },
+  {
+   "ano": 2023,
+   "jogos": 380,
+   "pênalti dado pelo VAR": 36,
+   "pênalti cancelado": 12,
+   "gol anulado": 43,
+   "gol validado": 16,
+   "cartão promovido": 27,
+   "vermelho dado": 3,
+   "cartão ao jogador errado": 2,
+   "confirmadas": 10,
+   "total": 150
+  },
+  {
+   "ano": 2024,
+   "jogos": 380,
+   "pênalti dado pelo VAR": 41,
+   "pênalti cancelado": 20,
+   "gol anulado": 42,
+   "gol validado": 18,
+   "cartão promovido": 22,
+   "vermelho dado": 3,
+   "cartão ao jogador errado": 2,
+   "confirmadas": 15,
+   "total": 163
+  },
+  {
+   "ano": 2025,
+   "jogos": 380,
+   "pênalti dado pelo VAR": 58,
+   "pênalti cancelado": 20,
+   "gol anulado": 41,
+   "gol validado": 19,
+   "cartão promovido": 36,
+   "vermelho dado": 9,
+   "cartão ao jogador errado": 3,
+   "confirmadas": 22,
+   "total": 208
+  },
+  {
+   "ano": 2026,
+   "jogos": 380,
+   "pênalti dado pelo VAR": 34,
+   "pênalti cancelado": 14,
+   "gol anulado": 46,
+   "gol validado": 14,
+   "cartão promovido": 30,
+   "vermelho dado": 10,
+   "cartão ao jogador errado": 2,
+   "confirmadas": 14,
+   "total": 164
+  }
+ ],
+ "var_tipos": [
+  {
+   "tipo": "pênalti dado pelo VAR",
+   "revertidas": 329,
+   "confirmadas": 51
+  },
+  {
+   "tipo": "pênalti cancelado",
+   "revertidas": 110,
+   "confirmadas": 22
+  },
+  {
+   "tipo": "gol anulado",
+   "revertidas": 310,
+   "confirmadas": 18
+  },
+  {
+   "tipo": "gol validado",
+   "revertidas": 129,
+   "confirmadas": 7
+  },
+  {
+   "tipo": "cartão promovido",
+   "revertidas": 200,
+   "confirmadas": 34
+  },
+  {
+   "tipo": "vermelho dado",
+   "revertidas": 33,
+   "confirmadas": 6
+  },
+  {
+   "tipo": "cartão ao jogador errado",
+   "revertidas": 16,
+   "confirmadas": 0
+  }
+ ],
+ "n_efeitos": 871,
+ "var_casa": {
+  "casa": -3.290000000000003,
+  "fora": -1.7787500000000023,
+  "n": 871
+ },
+ "var_nulo": {
+  "obs_sd": 7.592341286454397,
+  "nulo_medio": 8.375847299467408,
+  "nulo_p95": 10.566122184325085,
+  "p": 0.7205
+ },
+ "clubes_var": [
+  {
+   "clube": "Athletico",
+   "jogos": 228,
+   "pts": 15.572500000000005,
+   "dp": 7.6389890697042455,
+   "por_ano": 2.5954166666666674,
+   "n_ev": 66
+  },
+  {
+   "clube": "Palmeiras",
+   "jogos": 266,
+   "pts": 12.93125,
+   "dp": 9.16270726048988,
+   "por_ano": 1.8473214285714288,
+   "n_ev": 91
+  },
+  {
+   "clube": "Botafogo",
+   "jogos": 228,
+   "pts": 11.855,
+   "dp": 8.261374723687412,
+   "por_ano": 1.9758333333333333,
+   "n_ev": 78
+  },
+  {
+   "clube": "Sport Recife",
+   "jogos": 114,
+   "pts": 5.427500000000001,
+   "dp": 5.266846013461198,
+   "por_ano": 1.809166666666667,
+   "n_ev": 30
+  },
+  {
+   "clube": "Flamengo",
+   "jogos": 266,
+   "pts": 4.641249999999999,
+   "dp": 8.494069632230092,
+   "por_ano": 0.6630357142857142,
+   "n_ev": 78
+  },
+  {
+   "clube": "Coritiba",
+   "jogos": 152,
+   "pts": 4.427500000000002,
+   "dp": 7.101670942018571,
+   "por_ano": 1.1068750000000005,
+   "n_ev": 49
+  },
+  {
+   "clube": "Bahia",
+   "jogos": 228,
+   "pts": 3.572499999999999,
+   "dp": 9.072235455497932,
+   "por_ano": 0.5954166666666665,
+   "n_ev": 77
+  },
+  {
+   "clube": "Santos",
+   "jogos": 228,
+   "pts": 2.8549999999999995,
+   "dp": 10.404803843275783,
+   "por_ano": 0.4758333333333332,
+   "n_ev": 90
+  },
+  {
+   "clube": "Fluminense",
+   "jogos": 266,
+   "pts": 2.78625,
+   "dp": 8.599758204787285,
+   "por_ano": 0.39803571428571427,
+   "n_ev": 75
+  },
+  {
+   "clube": "Vitória",
+   "jogos": 114,
+   "pts": 2.1449999999999996,
+   "dp": 5.17093981606342,
+   "por_ano": 0.7149999999999999,
+   "n_ev": 31
+  },
+  {
+   "clube": "Atlético Goianiense",
+   "jogos": 152,
+   "pts": 1.5724999999999998,
+   "dp": 7.347913795042334,
+   "por_ano": 0.39312499999999995,
+   "n_ev": 48
+  },
+  {
+   "clube": "Vasco da Gama",
+   "jogos": 190,
+   "pts": 1.5724999999999998,
+   "dp": 6.848754155202672,
+   "por_ano": 0.3145,
+   "n_ev": 56
+  },
+  {
+   "clube": "América Mineiro",
+   "jogos": 114,
+   "pts": 1.35875,
+   "dp": 5.9790323581385945,
+   "por_ano": 0.45291666666666663,
+   "n_ev": 41
+  },
+  {
+   "clube": "Fortaleza",
+   "jogos": 228,
+   "pts": -1.21375,
+   "dp": 8.940374591636575,
+   "por_ano": -0.2022916666666667,
+   "n_ev": 94
+  },
+  {
+   "clube": "Cuiabá",
+   "jogos": 152,
+   "pts": -1.93125,
+   "dp": 6.600331989563929,
+   "por_ano": -0.4828125,
+   "n_ev": 43
+  },
+  {
+   "clube": "Internacional",
+   "jogos": 266,
+   "pts": -2.0687500000000005,
+   "dp": 10.017293494338617,
+   "por_ano": -0.29553571428571435,
+   "n_ev": 92
+  },
+  {
+   "clube": "Cruzeiro",
+   "jogos": 152,
+   "pts": -2.21375,
+   "dp": 6.002088408782058,
+   "por_ano": -0.5534375,
+   "n_ev": 47
+  },
+  {
+   "clube": "São Paulo",
+   "jogos": 266,
+   "pts": -2.5725000000000007,
+   "dp": 8.591179424500602,
+   "por_ano": -0.3675000000000001,
+   "n_ev": 85
+  },
+  {
+   "clube": "Juventude",
+   "jogos": 152,
+   "pts": -5.0,
+   "dp": 6.57085741307781,
+   "por_ano": -1.25,
+   "n_ev": 52
+  },
+  {
+   "clube": "Goiás",
+   "jogos": 114,
+   "pts": -5.358750000000001,
+   "dp": 6.6407393370598005,
+   "por_ano": -1.7862500000000003,
+   "n_ev": 41
+  },
+  {
+   "clube": "Grêmio",
+   "jogos": 228,
+   "pts": -8.786249999999999,
+   "dp": 9.756366402735106,
+   "por_ano": -1.464375,
+   "n_ev": 84
+  },
+  {
+   "clube": "Corinthians",
+   "jogos": 266,
+   "pts": -9.572500000000002,
+   "dp": 9.557948544853073,
+   "por_ano": -1.3675000000000002,
+   "n_ev": 88
+  },
+  {
+   "clube": "Red Bull Bragantino",
+   "jogos": 266,
+   "pts": -13.068750000000001,
+   "dp": 8.82551035154481,
+   "por_ano": -1.8669642857142859,
+   "n_ev": 77
+  },
+  {
+   "clube": "Ceará",
+   "jogos": 152,
+   "pts": -13.35875,
+   "dp": 7.55272667180926,
+   "por_ano": -3.3396875,
+   "n_ev": 50
+  },
+  {
+   "clube": "Atlético Mineiro",
+   "jogos": 266,
+   "pts": -13.78625,
+   "dp": 8.896342166900828,
+   "por_ano": -1.9694642857142857,
+   "n_ev": 80
+  }
+ ],
+ "var_forca": {
+  "r": 0.1276285103249398,
+  "n": 140
+ },
+ "var_grandes": {
+  "top6": 0.33678571428571435,
+  "resto": -0.1960586734693878,
+  "n6": 42,
+  "nr": 98
+ },
+ "var_repete": {
+  "r": -0.23954004599706827,
+  "n": 96
+ },
+ "impacto": {
+  "jogos_com_revertida": 733,
+  "jogos_resultado_mudou": 310,
+  "por_ano": {
+   "2020": 61,
+   "2021": 42,
+   "2022": 51,
+   "2023": 38,
+   "2024": 33,
+   "2025": 43,
+   "2026": 42
+  },
+  "pts_movidos": 603.9,
+  "jogos": 2660
+ },
+ "pconv": 0.78625
+}

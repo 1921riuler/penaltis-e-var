@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pênaltis e VAR na Série A: o VAR mudou o resultado de 1 em cada 9 jogos e não favorece clube nenhum</title>
+<meta name="description" content="800 pênaltis e 1.273 decisões do VAR na Série A 2020-2026: quem cobra, quem converte, o que o VAR mudou e se algum clube foi favorecido além do acaso.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1210;--sf:#141d1a;--ln:#26332e;--tx:#eaf1ee;--mu:#9bada6;--ac:#43c493;--qu:#ff8f6b;--al:#f2c14e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 Inter,system-ui,sans-serif}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+header{padding:44px 0 18px;border-bottom:1px solid var(--ln)}
+.tag{color:var(--ac);font-weight:600;font-size:14px}
+h1{font:700 clamp(32px,5.2vw,54px)/1.05 'Barlow Condensed',sans-serif;margin:10px 0 12px}
+h2{font:700 clamp(24px,3.4vw,34px)/1.1 'Barlow Condensed',sans-serif;margin:0 0 8px}
+h3{font:700 20px 'Barlow Condensed',sans-serif;margin:0 0 6px}
+.sub{color:var(--mu);max-width:780px;margin:0}
+section{padding:36px 0;border-bottom:1px solid var(--ln)}
+.lead{color:var(--mu);max-width:780px;margin:0 0 18px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:26px 0 6px}
+.kpi{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:16px}
+.kpi b{display:block;font:700 40px/1 'Barlow Condensed',sans-serif;color:var(--ac)}
+.kpi span{color:var(--mu);font-size:14px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:18px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.bar{display:grid;grid-template-columns:150px 1fr 90px;gap:10px;align-items:center;font-size:14px;margin:6px 0}
+.bar .t{height:20px;background:#0f1815;border-radius:4px;position:relative}
+.bar .t i{position:absolute;top:0;bottom:0;border-radius:4px;background:var(--ac)}
+.bar .t u{position:absolute;top:8px;height:4px;background:#d8e4de;opacity:.7;text-decoration:none}
+.bar .t .z{position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--mu)}
+.bar .v{text-align:right;color:var(--mu);font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:6px 8px;border-bottom:1px solid var(--ln);text-align:right}
+th:first-child,td:first-child{text-align:left}th{color:var(--mu);font-weight:500}
+.up{color:var(--ac)}.dn{color:var(--qu)}.mu{color:var(--mu)}
+.note{color:var(--mu);font-size:13px;margin-top:10px}
+ul.l{margin:6px 0;padding-left:18px;color:var(--mu)}
+a{color:var(--ac)}
+.scroll{overflow-x:auto;max-height:520px;overflow-y:auto}
+footer{padding:30px 0 60px;color:var(--mu);font-size:14px}
+@media(max-width:760px){.two{grid-template-columns:1fr}.bar{grid-template-columns:110px 1fr 70px}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<div class="tag">@1921riuler · atualizado em <span id="data"></span></div>
+<h1>O VAR mudou o resultado de 1 em cada 9 jogos da Série A, e nenhum clube foi favorecido além do acaso</h1>
+<p class="sub">800 pênaltis e 1.273 decisões do VAR em 2.660 jogos, de 2020 a 2026. Quem cobra, quem converte, o que o VAR mexeu nos pontos e se algum time ganhou ou perdeu mais do que a sorte explica.</p>
+<div class="kpis" id="kpis"></div>
+</div></header>
+<!--publicacao-->
+<style>
+#publicacao{background:#0b1210;border-bottom:1px solid #26332e;padding:36px 16px;color:#eaf1ee;font-family:Inter,system-ui,sans-serif}
+#publicacao .pb{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
+#publicacao .post{flex:0 1 460px;width:100%;max-width:460px;background:#141d1a;border:1px solid #26332e;border-radius:14px;overflow:hidden}
+#publicacao .ph{display:flex;align-items:center;gap:10px;padding:10px 14px}
+#publicacao .av{width:32px;height:32px;border-radius:50%;background:#43c493;color:#0b1210;display:grid;place-items:center;font-weight:700;font-family:'Barlow Condensed',Inter,sans-serif}
+#publicacao .ph b{font-size:.92rem}#publicacao .ph span{color:#9bada6;font-size:.8rem;margin-left:auto}
+#publicacao .car{position:relative}
+#publicacao .trk{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#publicacao .trk::-webkit-scrollbar{display:none}
+#publicacao .trk img{flex:0 0 100%;width:100%;aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start;cursor:zoom-in;display:block}
+#publicacao .nv{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:0;background:rgba(11,18,16,.75);color:#eaf1ee;font-size:1.2rem;cursor:pointer}
+#publicacao .nv:hover{background:#43c493;color:#0b1210}#publicacao .nv[hidden]{display:none}
+#publicacao .pv{left:8px}#publicacao .nx{right:8px}
+#publicacao .ct{position:absolute;top:10px;right:10px;background:rgba(11,18,16,.75);border-radius:12px;padding:2px 9px;font-size:.78rem}
+#publicacao .dots{display:flex;justify-content:center;gap:6px;padding:10px 0 4px}
+#publicacao .dots i{width:7px;height:7px;border-radius:50%;background:#26332e}#publicacao .dots i.on{background:#43c493}
+#publicacao .side{flex:1 1 280px;min-width:260px}
+#publicacao h2{font-family:'Barlow Condensed',Inter,sans-serif;font-size:2rem;margin:0 0 10px}
+#publicacao .leg{color:#eaf1ee;line-height:1.6;margin:0 0 12px}
+#publicacao .tags{color:#43c493;font-size:.9rem;margin:0 0 14px}
+#publicacao .dica{color:#9bada6;font-size:.85rem;margin:0}
+#lbx{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:99;cursor:zoom-out}
+#lbx.on{display:flex}#lbx img{max-height:96vh;max-width:96vw}
+</style>
+<section id="publicacao" aria-label="Publicação"><div class="pb"><div class="post"><div class="ph"><div class="av">R</div><b>@1921riuler</b><span>Publicação</span></div><div class="car"><div class="trk" tabindex="0"><img src="publicacoes/1_capa.png" loading="eager" alt="Quadro 1 de 5 da publicação"><img src="publicacoes/2_cobradores.png" loading="lazy" alt="Quadro 2 de 5 da publicação"><img src="publicacoes/3_var.png" loading="lazy" alt="Quadro 3 de 5 da publicação"><img src="publicacoes/4_clubes.png" loading="lazy" alt="Quadro 4 de 5 da publicação"><img src="publicacoes/5_favor.png" loading="lazy" alt="Quadro 5 de 5 da publicação"></div><div class="ct">1/5</div><button class="nv pv" aria-label="Quadro anterior" hidden>‹</button><button class="nv nx" aria-label="Próximo quadro">›</button></div><div class="dots"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div></div><div class="side"><h2>A análise em uma publicação</h2><p class="leg">O VAR mudou o resultado de 310 dos 2.660 jogos da Série A entre 2020 e 2026 (1 em cada 9). contando gols anulados ou validados e pênaltis que ele mandou marcar. Dos 800 pênaltis do período, 40% só saíram porque o VAR interveio; a conversão é de 78,6% e a variação entre cobradores é a de um sorteio: ninguém cobra melhor do que o acaso explica. No saldo de pontos por clube, Athletico (+15,6) e Atlético-MG (−13,8) estão nos extremos, mas a dispersão é a que o acaso gera e não repete de um ano para o outro.</p><p class="tags">#futebol #dados #brasileirao #var</p><p class="dica">Deslize ou use as setas para ver os quadros. Toque na imagem para ampliar.</p></div></div></section>
+<div id="lbx"><img alt=""></div>
+<script>
+(function(){
+ var root=document.getElementById('publicacao'),trk=root.querySelector('.trk'),im=trk.children,n=im.length;
+ var pv=root.querySelector('.pv'),nx=root.querySelector('.nx'),ct=root.querySelector('.ct'),dots=root.querySelectorAll('.dots i');
+ function at(){return Math.round(trk.scrollLeft/trk.clientWidth)}
+ function upd(){var i=at();ct.textContent=(i+1)+'/'+n;dots.forEach(function(d,k){d.classList.toggle('on',k===i)});pv.hidden=i===0;nx.hidden=i===n-1}
+ function go(i){trk.scrollTo({left:i*trk.clientWidth,behavior:'smooth'})}
+ trk.addEventListener('scroll',function(){requestAnimationFrame(upd)});
+ pv.onclick=function(){go(at()-1)};nx.onclick=function(){go(at()+1)};
+ root.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')go(Math.max(0,at()-1));if(e.key==='ArrowRight')go(Math.min(n-1,at()+1))});
+ var lb=document.getElementById('lbx'),li=lb.querySelector('img');
+ Array.prototype.forEach.call(im,function(x){x.onclick=function(){li.src=x.src;li.alt=x.alt;lb.classList.add('on')}});
+ lb.onclick=function(){lb.classList.remove('on')};
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});
+ upd();
+})();
+</script>
+<!--/publicacao-->
+
+
+
+<!--publicacao-->
+<section><div class="w">
+<h2 id="h-pen"></h2>
+<p class="lead">Pênaltis por temporada e quantos só existiram porque o VAR mandou marcar. Um pênalti "do VAR" é uma decisão de campo revertida, seguida de cobrança do mesmo lado nos 7 minutos seguintes.</p>
+<div class="card"><table id="t-anos"></table></div>
+<div class="note" id="n-anos"></div>
+</div></section>
+<section><div class="w">
+<h2 id="h-cob"></h2>
+<p class="lead">Cobradores com 6 ou mais pênaltis desde 2020. A barra mostra a conversão e o traço, o intervalo de 95% (com tão poucas cobranças, ele é largo).</p>
+<div class="two"><div class="card" id="cobs"></div><div class="card"><h3>Dá para dizer que alguém cobra melhor?</h3><div id="hab"></div></div></div>
+</div></section>
+<section><div class="w">
+<h2 id="h-var"></h2>
+<p class="lead">Cada decisão de campo que o VAR analisou e o que aconteceu. "Revertida" é quando o VAR mudou a decisão; "confirmada", quando manteve.</p>
+<div class="two"><div class="card"><table id="t-tipos"></table></div><div class="card"><table id="t-var-anos"></table></div></div>
+<div class="note" id="n-var"></div>
+</div></section>
+<section><div class="w">
+<h2 id="h-clu"></h2>
+<p class="lead">Saldo de pontos que cada decisão revertida do VAR deu ou tirou do clube, comparando o placar real com o placar sem a mudança (pênalti marcado pelo VAR que virou gol sai; gol anulado volta; gol validado sai; pênalti cancelado volta com a chance média de conversão). A faixa cinza é o que o acaso sozinho faz com cada clube.</p>
+<div class="card scroll" id="clu"></div>
+<div class="two" style="margin-top:18px"><div class="card"><h3>O acaso explica a dispersão?</h3><div id="nulo"></div></div><div class="card"><h3>Favorece os grandes ou o mandante?</h3><div id="grandes"></div></div></div>
+</div></section>
+<section><div class="w">
+<h2 id="h-pc"></h2>
+<p class="lead">Pênaltis a favor e contra por 38 jogos, soma de 2020 a 2026.</p>
+<div class="two"><div class="card"><h3>A favor</h3><div id="pf"></div></div><div class="card"><h3>Contra</h3><div id="pc"></div></div></div>
+<div class="note" id="n-pc"></div>
+</div></section>
+<section id="limites"><div class="w">
+<h2>Limites e método</h2>
+<div class="two">
+<div class="card"><h3>Limites</h3><ul class="l">
+<li>O efeito em pontos é calculado decisão por decisão, isolada: duas decisões no mesmo jogo não são somadas com interação.</li>
+<li>O pênalti cancelado volta com a conversão média (78,6%), não com a do cobrador.</li>
+<li>Vermelhos, cartões promovidos e cartões ao jogador errado são contados, mas não entram nos pontos.</li>
+<li>Só entram as decisões que o Sofascore registra; decisões que o VAR checou sem mostrar no feed não aparecem.</li>
+<li>O sentido das classes foi conferido nos dados (veja o método), não numa documentação oficial.</li>
+<li>Os intervalos dos cobradores são largos: 55 jogadores têm 5 ou mais pênaltis.</li>
+<li>Disputas de pênaltis (Libertadores, Copa do Brasil) ficaram de fora desta primeira versão.</li>
+</ul></div>
+<div class="card"><h3>Método</h3><ul class="l">
+<li>Fonte: incidentes do Sofascore por jogo (gols, pênaltis perdidos, decisões do VAR), 2.660 jogos da Série A 2020-2026.</li>
+<li>A classe da decisão é o que o árbitro de campo decidiu, e o campo <i>confirmada</i> diz se o VAR manteve. Conferência: 98% dos "pênalti não marcado, revertido" têm cobrança logo depois; só 2% dos "pênalti marcado, revertido" têm; 97% dos gols anulados não têm gol no lugar.</li>
+<li>Habilidade de cobrança: variância das taxas dos cobradores contra a variância esperada se todos tivessem a mesma chance (binomial), e correlação entre cobranças ímpares e pares.</li>
+<li>Acaso nos clubes: 2.000 sorteios em que cada decisão troca de lugar, ao acaso, os efeitos dos dois times.</li>
+<li>Código: <a href="https://github.com/1921riuler/base-futebol-br/tree/main/analises/penaltis_var">analises/penaltis_var</a>.</li>
+</ul></div></div>
+</div></section>
+<footer><div class="w">Fontes: Sofascore (incidentes por jogo, tratados e agregados; os dados brutos não são redistribuídos). · <a href="https://1921riuler.github.io/">Outros projetos</a></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const num=(x,d=1)=>{x=+x;if(Object.is(x,-0)||Math.abs(x)<1e-9)x=0;return x.toFixed(d).replace('.',',')};
+const pc=(x,d=1)=>num(x*100,d)+'%';
+const sg=(x,d=1)=>(x>0?'+':'')+num(x,d);
+const mil=x=>x.toLocaleString('pt-BR');
+fetch('dados.json',{cache:'no-cache'}).then(r=>r.json()).then(R=>{
+ $('data').textContent=R.gerado.split('-').reverse().join('/');
+ const K=R.kpis,I=R.impacto,H=R.habilidade;
+ $('kpis').innerHTML=[[mil(K.n),`pênaltis em ${mil(R.jogos)} jogos (${num(K.por_jogo,2)} por jogo)`],[pc(K.var_share,0),'dos pênaltis só saíram porque o VAR mandou marcar'],[pc(K.conv),'de conversão; ninguém cobra melhor que o acaso explica'],[`${I.jogos_resultado_mudou} jogos`,`tiveram o resultado mexido pelo VAR (${pc(I.jogos_resultado_mudou/R.jogos,0)})`]].map(([a,b])=>`<div class="kpi"><b>${a}</b><span>${b}</span></div>`).join('');
+ $('h-pen').textContent=`${pc(K.var_share,0)} dos pênaltis da Série A existem por causa do VAR`;
+ $('t-anos').innerHTML=`<tr><th>Ano</th><th>Pênaltis</th><th>Por jogo</th><th>Do VAR</th><th>Convertidos</th><th>Defendidos</th><th>Trave/fora</th></tr>`+R.anos.map(a=>`<tr><td>${a.ano}</td><td>${a.n}</td><td>${num(a.n/a.jogos,2)}</td><td>${a.var}</td><td>${pc(a.conv,0)}</td><td>${a.defesa}</td><td>${a.fora+a.trave}</td></tr>`).join('');
+ const cv=R.conv_var;
+ $('n-anos').textContent=`Conversão: ${pc(cv.com)} nos pênaltis marcados pelo VAR e ${pc(cv.sem)} nos demais. ${pc(K.casa,0)} dos pênaltis são do mandante. Dos ${K.n} pênaltis, ${K.defesa} foram defendidos.`;
+ $('h-cob').textContent='Ninguém cobra pênalti melhor do que o acaso explica';
+ const cb=R.cobradores.slice(0,14);
+ $('cobs').innerHTML=cb.map(c=>`<div class="bar"><span>${c.nome}<br><small class="mu">${c.clube}</small></span><div class="t"><i style="left:0;width:${c.conv*100}%"></i><u style="left:${c.lo*100}%;width:${(c.hi-c.lo)*100}%"></u></div><span class="v">${c.gols}/${c.n} · ${pc(c.conv,0)}</span></div>`).join('');
+ $('hab').innerHTML=`<ul class="l"><li>${H.cobradores} cobradores com 5 ou mais pênaltis.</li><li>Variância observada das taxas: ${num(H.var_obs*1000,1)}; a esperada se todos tivessem a mesma chance: ${num(H.var_binom*1000,1)}. <b>A real é menor ou igual à do sorteio.</b></li><li>Cobranças ímpares contra pares do mesmo jogador (${H.n_split} com 8 ou mais): correlação ${num(H.r_split,2)}.</li></ul><div class="note">Conclusão: com os dados da Série A, não há como separar o bom cobrador do sortudo. Quem cobra mais vezes (Gabigol, Reinaldo, Hulk) converte perto da média.</div>`;
+ const t=R.var_tipos;
+ $('h-var').textContent=`O VAR reverteu ${mil(t.reduce((s,x)=>s+x.revertidas,0))} decisões em ${R.anos.length} temporadas`;
+ $('t-tipos').innerHTML=`<tr><th>Decisão de campo</th><th>Revertidas</th><th>Confirmadas</th></tr>`+t.map(x=>`<tr><td>${x.tipo}</td><td>${x.revertidas}</td><td>${x.confirmadas}</td></tr>`).join('');
+ const keys=['pênalti dado pelo VAR','pênalti cancelado','gol anulado','gol validado','cartão promovido'];
+ $('t-var-anos').innerHTML=`<tr><th>Ano</th>${keys.map(k=>`<th>${k.replace('pênalti dado pelo VAR','pên. dado').replace('pênalti cancelado','pên. cancel.').replace('cartão promovido','cartão ↑')}</th>`).join('')}</tr>`+R.var_anos.map(a=>`<tr><td>${a.ano}</td>${keys.map(k=>`<td>${a[k]}</td>`).join('')}</tr>`).join('');
+ $('n-var').textContent=`Em ${I.jogos_com_revertida} jogos houve pelo menos uma decisão revertida; em ${I.jogos_resultado_mudou} deles o resultado (pontos) teria sido diferente sem o VAR, contando só gols e pênaltis marcados. Somando tudo, o VAR moveu ${num(I.pts_movidos,0)} pontos em 7 temporadas.`;
+ $('h-clu').textContent='Athletico e Palmeiras "ganharam" mais, Atlético-MG "perdeu" mais: o acaso faz isso';
+ const C=R.clubes_var,mx=Math.max(...C.map(c=>Math.max(Math.abs(c.pts),1.96*c.dp)))*1.05;
+ $('clu').innerHTML=C.map(c=>{const x=v=>50+v/mx*50;const lo=-1.96*c.dp,hi=1.96*c.dp;return`<div class="bar"><span>${c.clube}</span><div class="t"><div class="z"></div><i style="left:${c.pts>=0?50:x(c.pts)}%;width:${Math.abs(c.pts)/mx*50}%;background:${c.pts>=0?'var(--ac)':'var(--qu)'}"></i><u style="left:${x(lo)}%;width:${x(hi)-x(lo)}%"></u></div><span class="v ${c.pts>=0?'up':'dn'}">${sg(c.pts)}</span></div>`}).join('');
+ const N=R.var_nulo,G=R.var_grandes,VC=R.var_casa;
+ $('nulo').innerHTML=`<ul class="l"><li>Dispersão do saldo entre os clubes: desvio-padrão ${num(N.obs_sd,1)} pontos. Só com sorteio, ${num(N.nulo_medio,1)} (95% dos sorteios chegam a ${num(N.nulo_p95,1)}).</li><li>Chance de o acaso gerar uma dispersão tão grande ou maior: ${pc(N.p,0)}.</li><li>O saldo de um ano quase não repete no seguinte: correlação ${num(R.var_repete.r,2)} em ${R.var_repete.n} clubes-temporada.</li></ul>`;
+ $('grandes').innerHTML=`<ul class="l"><li>Os 6 melhores da temporada (por pontos): ${sg(G.top6,2)} ponto por temporada; os demais: ${sg(G.resto,2)}. Diferença pequena perto do ruído de cada clube (cerca de ±${num(1.96*C[0].dp,0)} pontos em 7 anos).</li><li>Mandantes: ${sg(VC.casa,1)} ponto no saldo das ${VC.n} decisões; visitantes: ${sg(VC.fora,1)}. O VAR não pende para o dono da casa.</li><li>Correlação entre força do time e saldo do VAR: ${num(R.var_forca.r,2)}.</li></ul>`;
+ $('h-pc').textContent='Time forte ganha mais pênaltis e sofre menos, por jogar mais perto do gol';
+ const bars=(arr,k,cor)=>{const m=Math.max(...arr.map(c=>c[k]));return arr.map(c=>`<div class="bar"><span>${c.clube}</span><div class="t"><i style="left:0;width:${c[k]/m*100}%;background:${cor}"></i></div><span class="v">${num(c[k],1)}</span></div>`).join('')};
+ const P=R.clubes_pen;
+ $('pf').innerHTML=bars([...P].sort((a,b)=>b.fav38-a.fav38).slice(0,10),'fav38','var(--ac)');
+ $('pc').innerHTML=bars([...P].sort((a,b)=>b.con38-a.con38).slice(0,10),'con38','var(--qu)');
+ $('n-pc').textContent=`Correlação entre pontos por jogo e pênaltis a favor por 38 jogos: ${num(R.forca.r_fav,2)}; contra: ${num(R.forca.r_con,2)} (${R.forca.n} clubes-temporada). Os 10 que mais recebem e os 10 que mais cometem.`;
+});
+</script>
+<script data-goatcounter="https://1921riuler.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
